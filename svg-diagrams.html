@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSPITAL</title>
+    <link rel="stylesheet" type="" href="style.css">
+</head>
+<body>
+   <header>
+  <h1>Akwa Clinic</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="patients.html">Patients</a> |
+  <a href="register-patients.html">Register</a> |
+  <a href="Appointments.html">Appointments</a> |
+  <a href="doctors.html">Our Doctors</a> |
+  <a href="departments.html">Departments</a> |
+  <a href="statistics.html">Statistics</a> |
+  <a href="canvas-report.html">Report</a> |
+  <a href="svg-diagrams.html">Diagrams</a> |
+  <a href="contact.html">Contact</a> |
+</nav>
+<hr>
+
+<section style="text-align:center; margin-top:30px;">
+
+    <h2>Advanced SVG Diagrams</h2>
+
+    <svg width="700" height="400">
+
+        <!-- Circle for patients -->
+        <circle cx="100" cy="100" r="50" fill="#81c784" stroke="#4caf50" stroke-width="4" opacity="0.8" />
+        <text x="100" y="105" font-size="16" text-anchor="middle" fill="white" font-family="Arial">Patients</text>
+
+        <!-- Polygon (alert symbol) -->
+        <polygon points="250,50 280,130 220,130" fill="#f44336" stroke="black" stroke-width="2" opacity="0.9"/>
+        <text x="250" y="150" font-size="14" text-anchor="middle" fill="black">Alert</text>
+
+        <!-- Gradient ellipse -->
+        <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: #64b5f6; stop-opacity:1" />
+                <stop offset="100%" style="stop-color: #2196f3; stop-opacity:1" />
+            </linearGradient>
+        </defs>
+
+        <ellipse cx="500" cy="100" rx="80" ry="50" fill="url(#grad1)" stroke="#1565c0" stroke-width="3" opacity="0.85"/>
+        <text x="500" y="105" font-size="16" text-anchor="middle" fill="white" font-family="Arial">Status</text>
+
+    </svg>
+
+</section>
+</body>
+</html>
